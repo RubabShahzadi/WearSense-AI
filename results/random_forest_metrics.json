@@ -1,0 +1,12 @@
+{
+    "model": "Random Forest",
+    "n_estimators": 300,
+    "random_state": 42,
+    "training_samples": 7352,
+    "testing_samples": 2947,
+    "features": 561,
+    "accuracy": 0.9287410926365796,
+    "precision_weighted": 0.9299114474624053,
+    "recall_weighted": 0.9287410926365796,
+    "f1_weighted": 0.9285233950455527
+}
